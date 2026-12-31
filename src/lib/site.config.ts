@@ -411,3 +411,6 @@ export function donateHref(): string {
 export function volunteerHref(): string {
   return linkOrEmail(siteConfig.volunteerUrl, `Volunteering with ${siteConfig.name}`)
 }
+
+/** The charity these policies speak for. `siteConfig` still holds the supporting organization's details. */
+export const charityName = 'Hollywood Sunset Free Clinic'
